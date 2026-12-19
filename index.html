@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>VEXORIA · دليل هوية مواطن إكس</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500;600&family=Noto+Nastaliq+Urdu:wght@400;600&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#040404; --ink:#0A0A0A; --line:rgba(217,184,99,.22);
+  --gold:#D9B863; --gold-dim:#C09A3E; --cream:#F2E8D5;
+  --red:#E0392C; --blue:#3B72E8;
+  --muted:rgba(242,232,213,.62);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--black); color:var(--cream);
+  font-family:'Amiri',serif; font-size:19px; line-height:1.95;
+  -webkit-font-smoothing:antialiased;
+}
+body:before{
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:1; opacity:.13; mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='600'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='600' height='600' filter='url(%23n)' opacity='0.55'/></svg>");
+}
+body:after{
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:0;
+  background:
+    radial-gradient(60% 40% at 15% 0%, rgba(217,184,99,.10), transparent 65%),
+    radial-gradient(55% 45% at 90% 100%, rgba(217,184,99,.07), transparent 70%);
+}
+.wrap{position:relative; z-index:2; max-width:1120px; margin:0 auto; padding:0 28px}
+.lat{font-family:'Inter',sans-serif; direction:ltr; unicode-bidi:isolate}
+.eyebrow{
+  font-family:'Inter',sans-serif; font-size:12px; letter-spacing:.42em; text-transform:uppercase;
+  color:rgba(217,184,99,.85); direction:ltr; text-align:right;
+}
+h2{font-family:'Noto Nastaliq Urdu',serif; font-weight:600; font-size:44px; line-height:1.9; color:var(--gold); margin:10px 0 14px}
+.lead{color:var(--muted); font-size:20px; max-width:62ch}
+.rule{height:1px; background:linear-gradient(90deg,rgba(217,184,99,.7),rgba(217,184,99,.06)); margin:26px 0 34px}
+
+/* hero */
+header.hero{min-height:88vh; display:flex; align-items:center; position:relative; overflow:hidden}
+.hero .v{position:absolute; left:50%; top:50%; transform:translate(-50%,-54%); font-family:'Cormorant Garamond',serif; font-weight:300; font-size:min(150vh,1150px); line-height:1; color:rgba(217,184,99,.045); pointer-events:none}
+.hero .inner{position:relative; width:100%; padding:120px 0 90px}
+.hero h1{font-family:'Cormorant Garamond',serif; font-weight:300; font-size:clamp(64px,10vw,132px); line-height:.95; margin:18px 0 6px; direction:ltr; text-align:right}
+.hero .ar-name{font-family:'Noto Nastaliq Urdu',serif; font-size:clamp(30px,4vw,52px); color:var(--gold); line-height:1.7; text-align:right}
+.hero p{margin-top:26px; max-width:58ch; color:rgba(242,232,213,.75); font-size:21px}
+.tags{display:flex; gap:10px; flex-wrap:wrap; margin-top:34px}
+.tags span{font-family:'Inter',sans-serif; font-size:11px; letter-spacing:.28em; text-transform:uppercase; color:rgba(242,232,213,.6); border:1px solid var(--line); padding:9px 14px; border-radius:2px; direction:ltr}
+nav.jump{position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:rgba(4,4,4,.78); border-bottom:1px solid rgba(217,184,99,.14)}
+nav.jump .wrap{display:flex; gap:26px; flex-wrap:wrap; padding-top:14px; padding-bottom:14px; justify-content:flex-start}
+nav.jump a{font-family:'Inter',sans-serif; font-size:12px; letter-spacing:.2em; color:rgba(242,232,213,.65); text-decoration:none; text-transform:uppercase; direction:ltr}
+nav.jump a:hover{color:var(--gold)}
+
+/* sections */
+section{padding:96px 0 20px; position:relative; scroll-margin-top:86px}
+.sec-head{display:flex; align-items:flex-start; gap:26px}
+.num{font-family:'Cormorant Garamond',serif; font-size:58px; line-height:1; color:rgba(217,184,99,.45); direction:ltr; padding-top:10px}
+
+figure{margin:34px 0 0}
+figure img{width:100%; display:block; border:1px solid var(--line); background:#000}
+figcaption{font-family:'Inter',sans-serif; font-size:11px; letter-spacing:.26em; text-transform:uppercase; color:rgba(242,232,213,.45); margin-top:12px; direction:ltr; text-align:right}
+
+.grid2{display:grid; grid-template-columns:1fr 1fr; gap:22px}
+.grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:22px}
+.grid3 figure{margin-top:26px}
+
+.rules{display:grid; grid-template-columns:1fr 1fr; gap:14px 34px; margin-top:36px}
+.rule-item{display:flex; gap:14px; align-items:flex-start; padding:16px 0; border-top:1px solid rgba(217,184,99,.12)}
+.rule-item .b{flex:0 0 auto; width:6px; height:6px; margin-top:14px; background:var(--gold); transform:rotate(45deg)}
+.rule-item p{font-size:18.5px; color:rgba(242,232,213,.85); line-height:1.85}
+.rule-item b{color:var(--gold); font-weight:400}
+.rule-item .r{color:var(--red)} .rule-item .bl{color:var(--blue)}
+
+/* swatches */
+.swatches{display:grid; grid-template-columns:repeat(5,1fr); gap:16px; margin-top:34px}
+.sw{border:1px solid var(--line); padding:0; overflow:hidden}
+.sw .chip{height:110px; box-shadow:inset 0 0 0 1px rgba(217,184,99,.18)}
+.sw .meta{padding:12px 14px; font-family:'Inter',sans-serif; direction:ltr; text-align:left}
+.sw .meta .n{font-size:13px; color:var(--cream)}
+.sw .meta .h{font-size:11px; letter-spacing:.16em; color:rgba(242,232,213,.5); margin-top:4px}
+.sw .ar-n{font-family:'Amiri',serif; direction:rtl; text-align:right; font-size:14px; color:rgba(242,232,213,.7); padding:0 14px 12px}
+
+/* fonts */
+.fonts{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:34px}
+.fc{border:1px solid var(--line); padding:24px 22px}
+.fc .s1{font-size:40px; line-height:2.1; color:var(--gold); padding-bottom:6px}
+.fc .s2{margin-top:22px; font-size:17px; color:rgba(242,232,213,.75); margin-top:10px; line-height:1.6}
+.fc .nm{font-family:'Inter',sans-serif; font-size:11px; letter-spacing:.26em; text-transform:uppercase; color:rgba(242,232,213,.45); margin-top:16px; direction:ltr; text-align:right}
+
+/* specs */
+.specs{margin-top:34px; border-top:1px solid rgba(217,184,99,.12)}
+.specs div{display:flex; justify-content:space-between; gap:20px; padding:15px 0; border-bottom:1px solid rgba(217,184,99,.12); font-size:18px}
+.specs span:first-child{color:rgba(242,232,213,.8)}
+.specs span:last-child{font-family:'Inter',sans-serif; font-size:13px; letter-spacing:.12em; color:var(--gold); direction:ltr}
+
+footer{padding:110px 0 70px; text-align:center; position:relative; z-index:2}
+footer .v{font-family:'Cormorant Garamond',serif; font-size:64px; color:rgba(217,184,99,.8); line-height:1}
+footer .tag{font-family:'Cormorant Garamond',serif; font-size:26px; color:rgba(242,232,213,.6); margin-top:8px; direction:ltr}
+footer .meta{font-family:'Inter',sans-serif; font-size:11px; letter-spacing:.3em; text-transform:uppercase; color:rgba(242,232,213,.35); margin-top:30px; direction:ltr}
+
+@media (max-width:860px){
+  .grid2,.grid3,.rules,.fonts,.swatches{grid-template-columns:1fr}
+  .swatches{grid-template-columns:1fr 1fr}
+  h2{font-size:34px}
+  section{padding:64px 0 10px}
+  .num{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="v">V</div>
+  <div class="wrap inner">
+    <div class="eyebrow">Vexoria · Visual Identity Guide · December 2026</div>
+    <h1>Citizen X</h1>
+    <div class="ar-name">مواطن إكس</div>
+    <p>دليل واحد لكل صورة وفيديو في السلسلة: الكاراكتر، الأوضة، الكابشن، والفريمات. أي حد يشتغل على Vexoria يمشي على الورقة دي.</p>
+    <div class="tags">
+      <span>Black</span><span>Gold</span><span>Cream</span><span>Glass</span><span>1080 × 1920</span>
+    </div>
+  </div>
+</header>
+
+<nav class="jump"><div class="wrap">
+  <a href="#character">Character</a>
+  <a href="#room">Room</a>
+  <a href="#caption">Caption</a>
+  <a href="#frames">Frames</a>
+  <a href="#color">Color</a>
+  <a href="#type">Type</a>
+  <a href="#specs">Specs</a>
+</div></nav>
+
+<section id="character"><div class="wrap">
+  <div class="sec-head"><div class="num">01</div><div>
+    <div class="eyebrow">Character</div>
+    <h2>الكاراكتر</h2>
+    <p class="lead">مواطن إكس راجل واحد. وشه ظاهر، وضله موجود. مش كاراكترين — حضور واحد بنورين.</p>
+  </div></div>
+  <figure>
+    <img src="character-sheet.jpg" alt="Character sheet — Citizen X">
+    <figcaption>Character sheet · front · three-quarter · shadow side · close-up</figcaption>
+  </figure>
+  <div class="rules">
+    <div class="rule-item"><div class="b"></div><p>راجل واحد في كل صورة. <b>نفس الوش، نفس الشعر، نفس الدقن.</b> مفيش نسخة تانية.</p></div>
+    <div class="rule-item"><div class="b"></div><p>اللبس ثابت: جاكيت أسود، تيرتل نيك أسود، منديل جيب حرير كريمي. مفيش بدلة ملونة ولا تيشيرت.</p></div>
+    <div class="rule-item"><div class="b"></div><p>النور ثابت: ريم لايت دهبي من الشمال، كي لايت كريمي من اليمين، وخلفية سودة بملمس طباشيري.</p></div>
+    <div class="rule-item"><div class="b"></div><p>التعبير: هادي وواثق، الذقن مايل لتحت شوية، وعينه في الكاميرا. مفيش ضحك.</p></div>
+    <div class="rule-item"><div class="b"></div><p>الضل هو نفسه في نص ضلمة، خط دهبي رفيع على الكتف والوش. مش شخصية تانية ومش وش تاني.</p></div>
+    <div class="rule-item"><div class="b"></div><p>حرف <span class="lat">V</span> محفور في الحيطة وراه، دهبي. مش لوجو ملزوق فوق الصورة.</p></div>
+    <div class="rule-item"><div class="b"></div><p>الصورة دايمًا سينمائية: عدسة 85mm، عمق ميدان ضحل، جراين خفيف.</p></div>
+    <div class="rule-item"><div class="b"></div><p>الضوء دهبي وكريمي بس. مفيش نيون أزرق أو أحمر على وشه — الأحمر والأزرق للكلام مش للنور.</p></div>
+  </div>
+</div></section>
+
+<section id="room"><div class="wrap">
+  <div class="sec-head"><div class="num">02</div><div>
+    <div class="eyebrow">Room</div>
+    <h2>الأوضة</h2>
+    <p class="lead">أوضة واحدة بنسختين. نفس المكان ونفس النور، والمحتوى اللي بيتغير.</p>
+  </div></div>
+  <div class="grid2">
+    <figure><img src="room-a.jpg" alt="Room version A — executive office"><figcaption>Version A · executive office</figcaption></figure>
+    <figure><img src="room-b.jpg" alt="Room version B — tech setup"><figcaption>Version B · same room, tech setup</figcaption></figure>
+  </div>
+  <div class="rules">
+    <div class="rule-item"><div class="b"></div><p>نفس الشبابيك، نفس الرفوف، نفس حرف <span class="lat">V</span>، ونفس النور في النسختين. لو شفت الأوضة لازم تعرفها فورًا.</p></div>
+    <div class="rule-item"><div class="b"></div><p><b>النسخة A:</b> مكتب رخام أسود، كرسي جلد كريمي، نحاس ودهب، كتب جلد على الرفوف، وسما مدينة من الشباك.</p></div>
+    <div class="rule-item"><div class="b"></div><p><b>النسخة B:</b> نفس الأوضة بشاشة منحنية كبيرة، كيبورد ميكانيكي، مايك على دراع، وشاشة تانية على الحيطة.</p></div>
+    <div class="rule-item"><div class="b"></div><p>النور: نيون دهبي دافي بيلعب على أسود وكريمي، وضبابة خفيفة في الهوا.</p></div>
+    <div class="rule-item"><div class="b"></div><p>عناصر بتتحرك لوحدها: الشاشة، وحرف <span class="lat">V</span>. مفيش حركة عشوائية تانية.</p></div>
+    <div class="rule-item"><div class="b"></div><p>الكاميرا أحيانًا مقفولة وأحيانًا ماشية. هو يقعد، يقف، يمشي في الأوضة، وساعات يكون بره المكتب خالص.</p></div>
+  </div>
+</div></section>
+
+<section id="caption"><div class="wrap">
+  <div class="sec-head"><div class="num">03</div><div>
+    <div class="eyebrow">Caption</div>
+    <h2>الكابشن</h2>
+    <p class="lead">دهبي على أسود زجاجي بملمس طباشيري. العربي بخط فارسي، والسطور قصيرة.</p>
+  </div></div>
+  <div class="grid2">
+    <figure><img src="card-1.jpg" alt="Hook card S1E1"><figcaption>S1E1 · hook card · 1080 × 1350</figcaption></figure>
+    <figure><img src="card-2.jpg" alt="Hook card S1E2"><figcaption>S1E2 · hook card · 1080 × 1350</figcaption></figure>
+  </div>
+  <div class="rules">
+    <div class="rule-item"><div class="b"></div><p>العربي بخط فارسي <span class="lat">(Nastaliq)</span>. الإنجليزي <span class="lat">Cormorant</span>. مفيش خط تالت.</p></div>
+    <div class="rule-item"><div class="b"></div><p>الدهبي هو الأساس. مفيش أبيض ناصع، ومفيش ألوان غير <span class="r">الأحمر</span> و<span class="bl">الأزرق</span>.</p></div>
+    <div class="rule-item"><div class="b"></div><p><span class="r">أحمر</span> = أهمية الكلمة. <span class="bl">أزرق</span> = لازمتها في اللحظة دي. واحدة من كل لون في الكارت، مش أكتر.</p></div>
+    <div class="rule-item"><div class="b"></div><p>سطور قصيرة. ٣ سطور هي الحد الأقصى، وكل سطر يقف لوحده.</p></div>
+    <div class="rule-item"><div class="b"></div><p>علامات صغيرة: <span class="lat">VEXORIA</span> فوق، رقم الحلقة على الناحية التانية، وحرف <span class="lat">V</span> صغير تحت.</p></div>
+    <div class="rule-item"><div class="b"></div><p>مفيش لوجو كبير، مفيش إيموجي، ومفيش زخرفة زيادة على الخلفية.</p></div>
+  </div>
+</div></section>
+
+<section id="frames"><div class="wrap">
+  <div class="sec-head"><div class="num">04</div><div>
+    <div class="eyebrow">Frames</div>
+    <h2>الفريمات</h2>
+    <p class="lead">كل فريم ١٠٨٠×١٩٢٠. نفس الحواف، نفس المساحة الآمنة، ونفس مكان الكابشن.</p>
+  </div></div>
+  <div class="grid3">
+    <figure><img src="frame-hook.jpg" alt="Hook frame"><figcaption>Hook · 3 sec</figcaption></figure>
+    <figure><img src="frame-room.jpg" alt="Character in room frame"><figcaption>Character in room</figcaption></figure>
+    <figure><img src="frame-close.jpg" alt="Closing frame"><figcaption>Close</figcaption></figure>
+  </div>
+  <div class="rules">
+    <div class="rule-item"><div class="b"></div><p>الهوك في أول ٣ ثواني: الفريم الأول سؤال، والكابشن في التلت التحتاني عشان الوش يفضل ظاهر.</p></div>
+    <div class="rule-item"><div class="b"></div><p>فريم الشخصية: وشه مش مغطي بكلام. الكابشن تحت، والكلمة المهمة بأحمر.</p></div>
+    <div class="rule-item"><div class="b"></div><p>القفلة: سطر إنجليزي وتحته معناه بالعربي، وحرف <span class="lat">V</span> كبير في الخلفية.</p></div>
+    <div class="rule-item"><div class="b"></div><p>المساحة الآمنة ٩٦px من كل ناحية. مفيش كلام بيلمس الحواف أو بيدخل تحت أزرار التطبيق.</p></div>
+    <div class="rule-item"><div class="b"></div><p>نفس التدرج الأسود تحت في كل فريم، عشان الكابشن يتقرأ على أي خلفية.</p></div>
+    <div class="rule-item"><div class="b"></div><p>مع كل حلقة ٣ صور ثابتة: كارت الهوك، لقطة الشخصية، وكارت القفلة.</p></div>
+  </div>
+</div></section>
+
+<section id="color"><div class="wrap">
+  <div class="sec-head"><div class="num">05</div><div>
+    <div class="eyebrow">Color</div>
+    <h2>الألوان</h2>
+    <p class="lead">خمسة ألوان بس. أسود وأربعة.</p>
+  </div></div>
+  <div class="swatches">
+    <div class="sw"><div class="chip" style="background:#040404;border-bottom:1px solid var(--line)"></div><div class="meta"><div class="n">Black</div><div class="h">#040404</div></div><div class="ar-n">الأسود</div></div>
+    <div class="sw"><div class="chip" style="background:#D9B863"></div><div class="meta"><div class="n">Gold</div><div class="h">#D9B863</div></div><div class="ar-n">الدهبي</div></div>
+    <div class="sw"><div class="chip" style="background:#F2E8D5"></div><div class="meta"><div class="n">Cream</div><div class="h">#F2E8D5</div></div><div class="ar-n">الكريمي</div></div>
+    <div class="sw"><div class="chip" style="background:#E0392C"></div><div class="meta"><div class="n">Red</div><div class="h">#E0392C</div></div><div class="ar-n">أحمر · أهمية</div></div>
+    <div class="sw"><div class="chip" style="background:#3B72E8"></div><div class="meta"><div class="n">Blue</div><div class="h">#3B72E8</div></div><div class="ar-n">أزرق · لازمة</div></div>
+  </div>
+</div></section>
+
+<section id="type"><div class="wrap">
+  <div class="sec-head"><div class="num">06</div><div>
+    <div class="eyebrow">Typography</div>
+    <h2>الخطوط</h2>
+    <p class="lead">تلات خطوط: واحد للعربي، واحد للعناوين الإنجليزية، وواحد للتفاصيل.</p>
+  </div></div>
+  <div class="fonts">
+    <div class="fc"><div class="s1" style="font-family:'Noto Nastaliq Urdu',serif;direction:rtl">الحاجة اللي ليها اسم</div><div class="s2">العربي كله بخط فارسي. الكابشن، العناوين، وأي كلمة عربية على الشاشة.</div><div class="nm">Noto Nastaliq Urdu</div></div>
+    <div class="fc"><div class="s1" style="font-family:'Cormorant Garamond',serif;direction:ltr;text-align:left">Citizen X</div><div class="s2" style="direction:ltr;text-align:left;font-family:'Cormorant Garamond',serif">العناوين الإنجليزية الكبيرة، سطور القفلة، وحرف V.</div><div class="nm">Cormorant Garamond</div></div>
+    <div class="fc"><div class="s1" style="font-family:'Inter',sans-serif;font-size:26px;direction:ltr;text-align:left;letter-spacing:.18em">VEXORIA · S1E1</div><div class="s2" style="direction:ltr;text-align:left;font-family:'Inter',sans-serif;font-size:14px">الليبل الصغيرة، أرقام الحلقات، وكل حاجة إدارية.</div><div class="nm">Inter</div></div>
+  </div>
+</div></section>
+
+<section id="specs"><div class="wrap">
+  <div class="sec-head"><div class="num">07</div><div>
+    <div class="eyebrow">Specs</div>
+    <h2>المقاسات</h2>
+    <p class="lead">القياسات اللي بتسلّم بيها، من غير اجتهاد.</p>
+  </div></div>
+  <div class="specs">
+    <div><span>كارت الهوك — ستوري وريلز</span><span>1080 × 1920</span></div>
+    <div><span>كارت الهوك — بينتريست</span><span>1000 × 1500</span></div>
+    <div><span>كارت القفلة</span><span>1080 × 1080 · 1000 × 1500</span></div>
+    <div><span>لقطة الشخصية</span><span>1080 × 1920</span></div>
+    <div><span>الأوضة — فيديو أفقي</span><span>1920 × 1080</span></div>
+    <div><span>المساحة الآمنة</span><span>96 PX</span></div>
+    <div><span>عدد الصور مع كل حلقة</span><span>3</span></div>
+  </div>
+</div></section>
+
+<footer>
+  <div class="v">V</div>
+  <div class="tag">Vexoria — your path to freedom.</div>
+  <div class="meta">Citizen X · Visual Identity · December 2026</div>
+</footer>
+
+</body>
+</html>
