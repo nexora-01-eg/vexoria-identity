@@ -103,8 +103,18 @@ footer .v{font-family:'Cormorant Garamond',serif; font-size:64px; color:rgba(217
 footer .tag{font-family:'Cormorant Garamond',serif; font-size:26px; color:rgba(242,232,213,.6); margin-top:8px; direction:ltr}
 footer .meta{font-family:'Inter',sans-serif; font-size:11px; letter-spacing:.3em; text-transform:uppercase; color:rgba(242,232,213,.35); margin-top:30px; direction:ltr}
 
+
+/* being / directions */
+.dir{display:grid; grid-template-columns:.55fr 1fr; gap:26px; margin-top:44px; padding-top:38px; border-top:1px solid rgba(217,184,99,.12); align-items:start}
+.dir figure{margin:0}
+.dir h3{font-family:'Noto Nastaliq Urdu',serif; font-weight:600; font-size:30px; line-height:1.95; color:var(--gold)}
+.dir h3 .tag{font-family:'Inter',sans-serif; font-size:11px; letter-spacing:.28em; color:rgba(242,232,213,.4); margin-inline-start:16px; direction:ltr; vertical-align:middle}
+.dir p{color:rgba(242,232,213,.82); font-size:18.5px; line-height:1.95; margin-top:10px; max-width:56ch}
+.dir .why{color:rgba(242,232,213,.45); font-size:15.5px; margin-top:12px; font-style:normal}
+.dir .why b{color:var(--gold); font-weight:400}
+
 @media (max-width:860px){
-  .grid2,.grid3,.rules,.fonts,.swatches{grid-template-columns:1fr}
+  .grid2,.grid3,.rules,.fonts,.swatches,.dir{grid-template-columns:1fr}
   .swatches{grid-template-columns:1fr 1fr}
   h2{font-size:34px}
   section{padding:64px 0 10px}
@@ -120,7 +130,7 @@ footer .meta{font-family:'Inter',sans-serif; font-size:11px; letter-spacing:.3em
     <div class="eyebrow">Vexoria · Visual Identity Guide · December 2026</div>
     <h1>Citizen X</h1>
     <div class="ar-name">مواطن إكس</div>
-    <p>دليل واحد لكل صورة وفيديو في السلسلة: الكاراكتر، الأوضة، الكابشن، والفريمات. أي حد يشتغل على Vexoria يمشي على الورقة دي.</p>
+    <p>دليل واحد لكل صورة وفيديو في السلسلة: الكيان، الأوضة، الكابشن، والفريمات. أي حد يشتغل على Vexoria يمشي على الورقة دي.</p>
     <div class="tags">
       <span>Black</span><span>Gold</span><span>Cream</span><span>Glass</span><span>1080 × 1920</span>
     </div>
@@ -128,7 +138,7 @@ footer .meta{font-family:'Inter',sans-serif; font-size:11px; letter-spacing:.3em
 </header>
 
 <nav class="jump"><div class="wrap">
-  <a href="#character">Character</a>
+  <a href="#being">Being</a>
   <a href="#room">Room</a>
   <a href="#caption">Caption</a>
   <a href="#frames">Frames</a>
@@ -137,25 +147,48 @@ footer .meta{font-family:'Inter',sans-serif; font-size:11px; letter-spacing:.3em
   <a href="#specs">Specs</a>
 </div></nav>
 
-<section id="character"><div class="wrap">
+<section id="being"><div class="wrap">
   <div class="sec-head"><div class="num">01</div><div>
-    <div class="eyebrow">Character</div>
-    <h2>الكاراكتر</h2>
-    <p class="lead">مواطن إكس راجل واحد. وشه ظاهر، وضله موجود. مش كاراكترين — حضور واحد بنورين.</p>
+    <div class="eyebrow">The Being</div>
+    <h2>الكيان</h2>
+    <p class="lead">مواطنهوش وش. الكيان اللي بيقدّم Vexoria مش راجل حقيقي، ومفيش وش حقيقي ورا أي قناع. تلات اتجاهات: اتنين مبنيين على الإنسان وهو غايب، وواحد مخترع من الصفر مالوش علاقة بالشكل البشري.</p>
   </div></div>
-  <figure>
-    <img src="character-sheet.jpg" alt="Character sheet — Citizen X">
-    <figcaption>Character sheet · front · three-quarter · shadow side · close-up</figcaption>
-  </figure>
+
+  <article class="dir">
+    <figure><img src="being-shadow-portrait.jpg" alt="The Shadow — portrait"><figcaption>01 · The Shadow · portrait</figcaption></figure>
+    <div>
+      <figure><img src="being-shadow-room.jpg" alt="The Shadow in Room A"><figcaption>01 · The Shadow · Room A</figcaption></figure>
+      <h3>الظل <span class="tag">The Shadow</span></h3>
+      <p>جسم أسود كامل، مفيش وش ولا ملامح. نقطتين دهبي خافتين بس مكان العينين، والباقي ضل. الشكل إنسان، والإنسان نفسه غايب.</p>
+      <p class="why">أقرب اتجاه للي سميته <b>«الأب الروحي»</b>.</p>
+    </div>
+  </article>
+
+  <article class="dir">
+    <figure><img src="being-mask-portrait.jpg" alt="The Mask — portrait"><figcaption>02 · The Mask · portrait</figcaption></figure>
+    <div>
+      <figure><img src="being-mask-room.jpg" alt="The Mask in Room A"><figcaption>02 · The Mask · Room A</figcaption></figure>
+      <h3>القناع <span class="tag">The Mask</span></h3>
+      <p>بدلة سوداء وقناع أملس من معدن أسود مصقول، عليه حرف <span class="lat">V</span> محفور دهبي، وريم لايت دهبي على حرف القناع. حاضر كشخص، من غير وش ومن غير هوية.</p>
+      <p class="why">أقرب اتجاه لحضور متكرر على الكاميرا.</p>
+    </div>
+  </article>
+
+  <article class="dir">
+    <figure><img src="being-obelisk-portrait.jpg" alt="The Obelisk — portrait"><figcaption>03 · The Obelisk · portrait</figcaption></figure>
+    <div>
+      <figure><img src="being-obelisk-room.jpg" alt="The Obelisk in Room A"><figcaption>03 · The Obelisk · Room A</figcaption></figure>
+      <h3>المسلة <span class="tag">The Obelisk</span></h3>
+      <p>جسم من حجر أسود مصقول، واقف على نقطة واحدة سايبة الهوا تحتها. مفيش راس ولا وش: فوقه تاج دهبي على شكل <span class="lat">V</span> مقلوب عايم في الهوا، وقضيبين دهبي عايمين على جنبه. شق نور دهبي شغال من فوق لتحت. شكله متصمّم، مش متخفي.</p>
+      <p class="why">كيان مخترع من الصفر: جسمه وحركته وشكله مش مأخودين من حد.</p>
+    </div>
+  </article>
+
   <div class="rules">
-    <div class="rule-item"><div class="b"></div><p>راجل واحد في كل صورة. <b>نفس الوش، نفس الشعر، نفس الدقن.</b> مفيش نسخة تانية.</p></div>
-    <div class="rule-item"><div class="b"></div><p>اللبس ثابت: جاكيت أسود، تيرتل نيك أسود، منديل جيب حرير كريمي. مفيش بدلة ملونة ولا تيشيرت.</p></div>
-    <div class="rule-item"><div class="b"></div><p>النور ثابت: ريم لايت دهبي من الشمال، كي لايت كريمي من اليمين، وخلفية سودة بملمس طباشيري.</p></div>
-    <div class="rule-item"><div class="b"></div><p>التعبير: هادي وواثق، الذقن مايل لتحت شوية، وعينه في الكاميرا. مفيش ضحك.</p></div>
-    <div class="rule-item"><div class="b"></div><p>الضل هو نفسه في نص ضلمة، خط دهبي رفيع على الكتف والوش. مش شخصية تانية ومش وش تاني.</p></div>
-    <div class="rule-item"><div class="b"></div><p>حرف <span class="lat">V</span> محفور في الحيطة وراه، دهبي. مش لوجو ملزوق فوق الصورة.</p></div>
-    <div class="rule-item"><div class="b"></div><p>الصورة دايمًا سينمائية: عدسة 85mm، عمق ميدان ضحل، جراين خفيف.</p></div>
-    <div class="rule-item"><div class="b"></div><p>الضوء دهبي وكريمي بس. مفيش نيون أزرق أو أحمر على وشه — الأحمر والأزرق للكلام مش للنور.</p></div>
+    <div class="rule-item"><div class="b"></div><p>مفيش وش في أي صورة. ولا عين بشرية، ولا فم، ولا ملامح تحت القناع.</p></div>
+    <div class="rule-item"><div class="b"></div><p>نفس الأوضة ونفس النور في التلاتة: أوضة <span class="lat">A</span>، ريم لايت دهبي، ضلمة كريمي، حرف <span class="lat">V</span> في الحيطة.</p></div>
+    <div class="rule-item"><div class="b"></div><p>الكيان أسود أو دهبي بس. مفيش لون تالت عليه، والأحمر والأزرق للكلام مش للجسم.</p></div>
+    <div class="rule-item"><div class="b"></div><p>الحركة: بيقف ويمشي ويتكلم بصوت هادي، ومش بيشرح. لو الاتجاه ظل — الضل بيتحرك لوحده، والكاميرا ثابتة.</p></div>
   </div>
 </div></section>
 
